@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import { AuthProvider } from "@/lib/auth";
 import { Header } from "@/components/Header";
+import { ServerWaking } from "@/components/ServerWaking";
 import "./globals.css";
 
 const heading = Bricolage_Grotesque({ variable: "--font-heading", subsets: ["latin"], weight: ["600", "800"] });
@@ -18,6 +19,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col font-sans">
         <AuthProvider>
           <Header />
+          <ServerWaking />
           <main className="flex-1 w-full max-w-5xl mx-auto px-5 sm:px-8 pb-20">{children}</main>
           <footer className="border-t border-line py-8 text-center text-sm text-muted">
             Box Turnos · Proyecto de portfolio de Sofía Ibarra
