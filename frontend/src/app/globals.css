@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* Palette: peony, burgundy, pistachio, fuchsia, blood orange. */
+@theme {
+  --color-peony: #fad2e1;
+  --color-peony-soft: #fdeef3;
+  --color-burgundy: #770523;
+  --color-burgundy-deep: #4d0216;
+  --color-pistachio: #d0d996;
+  --color-pistachio-soft: #edf0d2;
+  --color-fuchsia: #d81a67;
+  --color-orange: #dd4e28;
+  --color-cream: #fff8f4;
+  --color-ink: #3a0412;
+  --color-muted: #8c5465;
+  --color-line: #f1d6df;
+
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+}
+
+html {
+  background: var(--color-cream);
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+::selection {
+  background: var(--color-peony);
+  color: var(--color-burgundy);
+}
